@@ -1,0 +1,6 @@
+{
+  "name": "HBase vs MySQL Performance Lab",
+  "description": "Interactive benchmark simulator and architectural comparison of Apache HBase and MySQL InnoDB on large datasets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
